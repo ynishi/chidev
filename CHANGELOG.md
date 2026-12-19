@@ -672,6 +672,12 @@ and this project adheres to
   `CheckResult { findings, outside }`.
 - `check_list` entries have a `kind`.
 
+### Security
+
+- The bundled SQLite is 3.54.1 (`rusqlite` 0.43), past RUSTSEC-2026-0459: opening
+  a database together with a `-wal` file of a different page size could return
+  uninitialized memory.
+
 ## [0.1.0] - 2026-10-25
 
 The first release. Everything below was written while chidev was unreleased; an
